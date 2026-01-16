@@ -1,0 +1,10 @@
+const AdminDashboard = () => {
+  const navigate = useNavigate();
+
+  return (
+    <button
+      className="btn btn-secondary"
+      onClick={() => navigate("/admin-settings")}
+    >
+      Settings
+    </button>
