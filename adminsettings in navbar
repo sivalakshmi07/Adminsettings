@@ -8,3 +8,30 @@ const AdminDashboard = () => {
     >
       Settings
     </button>
+
+
+AdminSettings.js
+import React from "react";
+
+const AdminSettings = () => {
+  return (
+    <div className="container mt-4">
+      <h3>Admin Settings</h3>
+      <p>Manage application settings here.</p>
+    </div>
+  );
+};
+
+export default AdminSettings;
+
+
+AdminSettings.js:
+
+import { useEffect } from "react";
+import { useNavigate } from "react-router-dom";
+
+useEffect(() => {
+  if (localStorage.getItem("isAdmin") !== "true") {
+    navigate("/");
+  }
+}, []);
